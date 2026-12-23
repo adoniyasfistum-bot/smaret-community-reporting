@@ -1,0 +1,1 @@
+# smaret-community-reporting
